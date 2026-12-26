@@ -42,6 +42,9 @@ The measurement was replaced as well. Its weaknesses are listed in [RESULTS.md](
 
 ## Not checked
 
-- GitHub's own machines. The steps of the GitHub Actions workflow were run in containers with the program `act`, for PHP 8.3, 8.4 and 8.5. The workflow has not run on GitHub itself.
 - Redis cluster, a failover, a Redis under heavy load.
 - Real traffic. Nobody uses this in production.
+
+## Run on GitHub
+
+On 26 December 2026 the workflow passed on GitHub in all six combinations of PHP 8.3, 8.4 and 8.5 with Redis 7.0 and 7.4.
