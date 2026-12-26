@@ -1,0 +1,27 @@
+{
+    "name": "vimpil/borrowed-data",
+    "description": "What do visitors see when the API you depend on is slow, limited or down? Six ways to deal with it, measured on a real web server, and a small Redis implementation.",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.3",
+        "ext-curl": "*",
+        "ext-redis": "^6.0"
+    },
+    "require-dev": {
+        "illuminate/cache": "^13.49",
+        "illuminate/container": "^13.49",
+        "illuminate/redis": "^13.49",
+        "phpstan/phpstan": "^2.1",
+        "phpunit/phpunit": "^12.0",
+        "symfony/cache": "^7.4"
+    },
+    "autoload": { "psr-4": { "BorrowedData\\": "src/" } },
+    "autoload-dev": { "psr-4": { "BorrowedData\\Tests\\": "tests/", "BorrowedData\\Experiments\\": "experiments/" } },
+    "scripts": {
+        "test": "phpunit",
+        "analyse": "phpstan analyse --no-progress",
+        "sabotage": ["Composer\\Config::disableProcessTimeout", "@php tests/sabotage.php"]
+    },
+    "config": { "sort-packages": true }
+}
