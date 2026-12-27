@@ -181,7 +181,3 @@ What was checked and what was not: [docs/VERIFICATION.md](docs/VERIFICATION.md).
 The harbour office and its data are synthetic, written for this project. For background, see [RFC 5861](https://www.rfc-editor.org/rfc/rfc5861) (stale content), [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110#section-10.2.3) (`Retry-After`) and the [Redis documentation](https://redis.io/docs/latest/develop/data-types/streams/).
 
 [MIT license](LICENSE)
-
-## License
-
-[MIT](LICENSE)
