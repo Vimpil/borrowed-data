@@ -1,5 +1,7 @@
 # Borrowed data
 
+[![tests](https://github.com/Vimpil/borrowed-data/actions/workflows/tests.yml/badge.svg)](https://github.com/Vimpil/borrowed-data/actions/workflows/tests.yml)
+
 Your page shows data that belongs to somebody else: tide times, exchange rates, parcel positions. Their service takes a third of a second, allows five requests per second, and sometimes it is slow, broken or gone. **What do your visitors see then?**
 
 This repository measures six answers to that question on a real web server, and contains the sixth one: a small PHP library for Redis.
